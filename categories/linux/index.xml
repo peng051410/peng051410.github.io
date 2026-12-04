@@ -9,7 +9,7 @@
       <url>http://blog.imcompany.cn/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
       <link>http://blog.imcompany.cn/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
     </image>
-    <generator>Hugo -- 0.170.1</generator>
+    <generator>Hugo -- 0.171.0</generator>
     <language>en</language>
     <lastBuildDate>Mon, 26 Jan 2026 15:45:16 +0800</lastBuildDate>
     <atom:link href="http://blog.imcompany.cn/categories/linux/index.xml" rel="self" type="application/rss+xml" />
@@ -154,7 +154,7 @@
 &lt;p&gt;编码是个大话题，后续好好学习一下&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;h2 id=&#34;ref&#34;&gt;REF&lt;/h2&gt;
-&lt;h3 id=&#34;wc--unix--wikipedia-useskin-vector&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Wc_(Unix)?useskin=vector&#34;&gt;wc (Unix) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
+&lt;h3 id=&#34;wc--unix--wikipedia-useskin-vector&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Wc_%28Unix%29?useskin=vector&#34;&gt;wc (Unix) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
 &lt;h3 id=&#34;wc-how-to-display-the-number-of-lines-words-and-characters-in-separate-lines-unix-and-linux-stack-exchange&#34;&gt;&lt;a href=&#34;https://unix.stackexchange.com/questions/154322/how-to-display-the-number-of-lines-words-and-characters-in-separate-lines&#34;&gt;wc - How to display the number of lines, words and characters in separate lines? - Unix &amp;amp; Linux Stack Exchange&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;Captured On: &lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;[2023-03-02 Thu 16:28]&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;</description>
     </item>
@@ -221,7 +221,7 @@
 &lt;h3 id=&#34;tail-f-pid-n-file&#34;&gt;tail -f &amp;ndash;pid=n file&lt;/h3&gt;
 &lt;p&gt;监控文件输出，当监控的进程退出时， &lt;strong&gt;tail&lt;/strong&gt; 程序退出&lt;/p&gt;
 &lt;h2 id=&#34;ref&#34;&gt;REF&lt;/h2&gt;
-&lt;h3 id=&#34;head--unix--wikipedia-useskin-vector&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Head_(Unix)?useskin=vector&#34;&gt;head (Unix) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
+&lt;h3 id=&#34;head--unix--wikipedia-useskin-vector&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Head_%28Unix%29?useskin=vector&#34;&gt;head (Unix) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
 &lt;h3 id=&#34;using-linux-tail-command-with-pid-terminate-option-youtube&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=wWHz1mfFZ-w&#34;&gt;Using Linux Tail Command with PID Terminate Option - YouTube&lt;/a&gt;&lt;/h3&gt;</description>
     </item>
     <item>
@@ -335,7 +335,7 @@
 &lt;img loading=&#34;lazy&#34; src=&#34;https://cdn.jsdelivr.net/gh/peng051410/bucket@main/img/3N9iFx.png&#34;&gt;&lt;/p&gt;
 &lt;p&gt;如图， &lt;strong&gt;ff.txt&lt;/strong&gt; 文件与 &lt;strong&gt;a.txt&lt;/strong&gt; 的时间同步了&lt;/p&gt;
 &lt;h2 id=&#34;ref&#34;&gt;REF&lt;/h2&gt;
-&lt;h3 id=&#34;touch--command--wikipedia&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Touch_(command)&#34;&gt;touch (command) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
+&lt;h3 id=&#34;touch--command--wikipedia&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Touch_%28command%29&#34;&gt;touch (command) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
 &lt;h3 id=&#34;check-file-access-and-modification-time-in-linux-linux-tutorials-learn-linux-configuration&#34;&gt;&lt;a href=&#34;https://linuxconfig.org/check-file-access-and-modification-time-in-linux&#34;&gt;Check file access and modification time in Linux - Linux Tutorials - Learn Linux Configuration&lt;/a&gt;&lt;/h3&gt;
 &lt;h3 id=&#34;stat--1--file-file-system-status-linux-man-page&#34;&gt;&lt;a href=&#34;https://linux.die.net/man/1/stat&#34;&gt;stat(1): file/file system status - Linux man page&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;Captured On: &lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;[2023-01-06 Fri 18:55]&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;</description>
@@ -440,8 +440,8 @@
 &lt;p&gt;执行覆盖，不提示
 &lt;img loading=&#34;lazy&#34; src=&#34;https://cdn.jsdelivr.net/gh/peng051410/bucket@main/img/uBKFdn.png&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;ref&#34;&gt;REF&lt;/h2&gt;
-&lt;h3 id=&#34;cp--unix--wikipedia&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Cp_(Unix)&#34;&gt;cp (Unix) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
-&lt;h3 id=&#34;mv--unix--wikipedia&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Mv_(Unix)&#34;&gt;mv (Unix) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
+&lt;h3 id=&#34;cp--unix--wikipedia&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Cp_%28Unix%29&#34;&gt;cp (Unix) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
+&lt;h3 id=&#34;mv--unix--wikipedia&#34;&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Mv_%28Unix%29&#34;&gt;mv (Unix) - Wikipedia&lt;/a&gt;&lt;/h3&gt;
 &lt;h3 id=&#34;two-great-uses-for-the-cp-command-opensource-dot-com&#34;&gt;&lt;a href=&#34;https://opensource.com/article/17/7/two-great-uses-cp-command&#34;&gt;Two great uses for the cp command | Opensource.com&lt;/a&gt;&lt;/h3&gt;</description>
     </item>
     <item>

@@ -9,7 +9,7 @@
       <url>http://blog.imcompany.cn/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
       <link>http://blog.imcompany.cn/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
     </image>
-    <generator>Hugo -- 0.170.1</generator>
+    <generator>Hugo -- 0.171.0</generator>
     <language>en</language>
     <lastBuildDate>Fri, 30 May 2025 16:08:51 +0800</lastBuildDate>
     <atom:link href="http://blog.imcompany.cn/tags/code/index.xml" rel="self" type="application/rss+xml" />
@@ -79,7 +79,7 @@
 &lt;li&gt;字符串处理，常见的如处理字符串的第一个/最后一个字符&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h3 id=&#34;string-dot-format&#34;&gt;String.format&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html#format(java.lang.String,java.lang.Object...)&#34;&gt;String.format()&lt;/a&gt;是一个格式化的方法，使用%为前缀来表示要格式化的内容占位，一般的使用方法为：&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html#format%28java.lang.String,java.lang.Object...%29&#34;&gt;String.format()&lt;/a&gt;是一个格式化的方法，使用%为前缀来表示要格式化的内容占位，一般的使用方法为：&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;String&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;na&#34;&gt;format&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;test result is %s&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;success&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;&lt;span class=&#34;w&#34;&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;但是当要格式化的占位符与参数个数不同时会发生什么呢？&lt;/p&gt;
 &lt;h4 id=&#34;占位符个数与参数个数相同&#34;&gt;占位符个数与参数个数相同&lt;/h4&gt;
